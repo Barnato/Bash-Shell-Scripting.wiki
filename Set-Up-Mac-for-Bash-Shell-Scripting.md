@@ -42,7 +42,7 @@ Taken from [How to make a simple bash script (Mac) ](https://www.hastac.org/blog
 
 This will change it into an executable file.
 
-Now type in ./(File Name). Im going to type in
+16. Now type in ./(File Name). Im going to type in
 
 `./FirstScript`
 
