@@ -13,7 +13,7 @@ Taken from [How to make a simple bash script (Mac) ](https://www.hastac.org/blog
 4. Select “Format” from the Menu and then click “Make Plain Text.” 
 
 5. Next click “File” and then “Save.”
-[[https://github.com/Barnato/Bash-Shell-Scripting/shell.png|alt=shell]]
+[https://github.com/Barnato/Bash-Shell-Scripting/shell.png|alt=shell]
 6. Name it whatever you would like, but remember how you typed the name because we are going to be using that exact name in the terminal.
 
 7. Name it “FirstScript”, save it in my Documents folder.
