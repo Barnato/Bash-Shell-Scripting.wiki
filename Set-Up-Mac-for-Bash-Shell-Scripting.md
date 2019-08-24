@@ -44,7 +44,7 @@ This will change it into an executable file.
 
 Now type in ./(File Name). Im going to type in
 
-./FirstScript
+`./FirstScript`
 
 You should see “Hello World” printed out.
 
