@@ -1,5 +1,10 @@
 ### How to make a simple bash script (Mac)
 
+Highlevel steps:
+
+Every time you want to create a Bash Shell script you start by opening a new Bash script file in the TextEdit or any other text editor. Type your script and then you save it.
+
+
 Taken from [How to make a simple bash script (Mac) ](https://www.hastac.org/blogs/joe-cutajar/2015/04/21/how-make-simple-bash-script-mac)
 
 1. The first step to make a simple bash script is writing the script.
@@ -38,6 +43,7 @@ Taken from [How to make a simple bash script (Mac) ](https://www.hastac.org/blog
 
 15. Now we have to change the file we saved to an executable file. Type in chmod 700(file Name). I’m going to type in
 
+#Chmod 700 (chmod a+rwx,g-rwx,o-rwx) sets permissions so that, (U)ser / owner can read, can write and can execut
 `chmod 700 FirstScript`
 
 This will change it into an executable file.
@@ -47,4 +53,3 @@ This will change it into an executable file.
 `./FirstScript`
 
 You should see “Hello World” printed out.
-
