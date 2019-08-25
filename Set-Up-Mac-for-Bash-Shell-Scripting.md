@@ -41,12 +41,10 @@ Taken from [How to make a simple bash script (Mac) ](https://www.hastac.org/blog
 
 `cd documents`
 
-15. Now we have to change the file we saved to an executable file. Type in chmod 700(file Name). I’m going to type in
-
-#Chmod 700 (chmod a+rwx,g-rwx,o-rwx) sets permissions so that, (U)ser / owner can read, can write and can execut
+15. Now we have to change the file we saved to an executable file. Type in chmod 700(file Name). I’m going to type in 
 `chmod 700 FirstScript`
 
-This will change it into an executable file.
+Note: Chmod 700 (chmod a+rwx,g-rwx,o-rwx) sets permissions so that, (U)ser / owner can read, can write and can execute. So Chmod 700 will change it into an executable file.
 
 16. Now type in ./(File Name). Im going to type in
 
